@@ -1,0 +1,51 @@
+{
+  "lines": [
+    {
+      "words": [
+        { "text": "This", "start": 122.79, "end": 123.41 },
+        { "text": "is", "start": 123.41, "end": 124.14 },
+        {
+          "text": "mutiny",
+          "end": 128.11,
+          "syllables": [
+            { "text": "mu", "start": 124.14 },
+            { "text": "ti", "start": 124.71 },
+            { "text": "ny", "start": 125.21 }
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        { "text": "Burned", "start": 128.11, "end": 128.75 },
+        { "text": "from", "start": 128.75, "end": 129.41 },
+        {
+          "text": "inside",
+          "end": 130.57,
+          "syllables": [
+            { "text": "in", "start": 129.41 },
+            { "text": "side", "start": 129.98 }
+          ]
+        },
+        { "text": "out", "start": 130.57, "end": 133.42 }
+      ]
+    },
+    {
+      "words": [
+        { "text": "There's", "start": 133.42, "end": 134.06 },
+        { "text": "no", "start": 134.06, "end": 134.76 },
+        { "text": "need", "start": 134.76, "end": 135.42 },
+        { "text": "for", "start": 135.42, "end": 135.98 },
+        { "text": "kings", "start": 135.98, "end": 138.77 }
+      ]
+    },
+    {
+      "words": [
+        { "text": "I'm", "start": 138.77, "end": 139.41 },
+        { "text": "your", "start": 139.41, "end": 140.12 },
+        { "text": "captain", "start": 140.12, "end": 141.24 },
+        { "text": "now", "start": 141.24, "end": 141.84 }
+      ]
+    }
+  ]
+}
