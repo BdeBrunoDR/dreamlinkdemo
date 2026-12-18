@@ -708,7 +708,7 @@ var ComboPhase = ComboPhase || {};
         const songName = typeof BattleFlowHook !== "undefined" ? BattleFlowHook._activeSongName : null;
         let beats;
         if (songName && typeof SongChartManager !== "undefined" && SongChartManager.beatsReady(songName)) {
-            // El mismo margen de cuenta atrás que usa el ataque real.
+            // El mismo margen de cuenta atrás que usa el ataque real
             beats = SongChartManager.nextBeats(songName, now, 9, 0);
         } else {
             const beat = 60.0 / BPM;
