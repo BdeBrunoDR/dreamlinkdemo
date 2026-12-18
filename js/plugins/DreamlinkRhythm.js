@@ -443,10 +443,10 @@ var ComboPhase = ComboPhase || {};
 
     const ATTACK_PATTERNS = [
         { id: "classic", name: "Atacar", en: "Attack", color: "#ffe633", tint: [255, 225, 90, 70], offsets: [0, 4], zoom: 1.0 },
-        { id: "charged", name: "Golpe cargado", en: "Heavy hitter", desc: "Gran daño · aturde con 2 perfectos", descEn: "High damage · stuns on 2 perfects", color: "#ffb347", tint: [255, 130, 30, 90], offsets: [4, 7], min: 0.35, max: 1.7, zoom: 1.0 },
-        { id: "flurry", name: "Ráfaga", en: "Flurry", desc: "5 golpes rápidos · menor daño · ceguera si se clavan", descEn: "5 quick hits · lower damage · blind on perfect", color: "#75e6ff", tint: [50, 210, 255, 90], offsets: [4, 4.5, 5, 5.5, 6], min: 0.55, max: 1.3, zoom: 0.82 },
-        { id: "feint", name: "Finta y gancho", en: "Feint & hook", desc: "Pausa + remate · aturde si se clavan los 3", descEn: "Pause, then hook · stuns on 3 perfects", color: "#d59aff", tint: [190, 80, 255, 90], offsets: [4, 6, 7], min: 0.5, max: 1.55, zoom: 0.9 },
-        { id: "steady", name: "Ritmo constante", en: "Steady rhythm", desc: "4 golpes · daño estable · sin estado extra", descEn: "4 hits · steady damage · no status bonus", color: "#9dff9a", tint: [100, 255, 100, 90], offsets: [4, 5, 6, 7], min: 0.65, max: 1.45, zoom: 0.78 }
+        { id: "charged", name: "Homerun", en: "Homerun", desc: "Golpe, dos silencios, golpe.", descEn: "Beat, two silences, beat.", color: "#ffb347", tint: [255, 130, 30, 90], offsets: [4, 7], min: 0.35, max: 1.7, zoom: 1.0 },
+        { id: "flurry", name: "Ráfaga", en: "Flurry", desc: "5 golpes rápidos.", descEn: "5 quick hits.", color: "#75e6ff", tint: [50, 210, 255, 90], offsets: [4, 4.5, 5, 5.5, 6], min: 0.55, max: 1.3, zoom: 0.82 },
+        { id: "feint", name: "Petalos de acero", en: "Steel Bullets", desc: "Pausa + remate.", descEn: "Pause, then hook.", color: "#d59aff", tint: [190, 80, 255, 90], offsets: [4, 6, 7], min: 0.5, max: 1.55, zoom: 0.9 },
+        { id: "steady", name: "Ritmo constante", en: "Steady rhythm", desc: "4 golpes seguidos.", descEn: "4 steady hits.", color: "#9dff9a", tint: [100, 255, 100, 90], offsets: [4, 5, 6, 7], min: 0.65, max: 1.45, zoom: 0.78 }
     ];
 
     function patternRestOffsets(offsets) {
